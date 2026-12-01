@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PHÒNG THOÁT HIỂM & LUYỆN TẬP BÀI 10: TỌA ĐỘ VECTƠ - TOÁN 10</title>
+    <title>PHÒNG THOÁT HIỂM & LUYỆN TẬP BÀI 11: TÍCH VÔ HƯỚNG CỦA HAI VÉCTƠ - TOÁN 10</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     
@@ -295,8 +295,8 @@
         #quiz-app-wrapper .short-answer-input:focus { border-color: var(--primary-color); }
         #quiz-app-wrapper .control-panel { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 15px; display: flex; flex-direction: column; justify-content: space-between; }
         #quiz-app-wrapper .timer-display { font-size: 20px; font-weight: bold; color: var(--danger-color); text-align: center; padding: 10px; background: #fef2f2; border-radius: 6px; border: 1px solid #fecaca; margin-bottom: 15px; font-family: monospace; }
-        #quiz-app-wrapper .question-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 20px; }
-        #quiz-app-wrapper .grid-btn { padding: 10px 0; background: var(--white); border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; transition: all 0.2s; text-align: center; }
+        #quiz-app-wrapper .question-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-bottom: 20px; }
+        #quiz-app-wrapper .grid-btn { padding: 9px 0; background: var(--white); border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; transition: all 0.2s; text-align: center; }
         #quiz-app-wrapper .grid-btn:hover { background: #f1f5f9; }
         #quiz-app-wrapper .grid-btn.current { border: 2px solid var(--primary-color); box-shadow: 0 0 0 2px rgba(18, 59, 117, 0.2); }
         #quiz-app-wrapper .grid-btn.answered { background-color: #3b82f6; color: var(--white); border-color: #3b82f6; }
@@ -356,12 +356,12 @@
   </script>
 
   <!-- ========================================================
-       GIAI ĐOẠN 1: PHÒNG THOÁT HIỂM (BÀI 10 - TỌA ĐỘ VECTƠ OXY)
+       GIAI ĐOẠN 1: PHÒNG THOÁT HIỂM (BÀI 11 - TÍCH VÔ HƯỚNG)
   ======================================================== -->
   <div id="escape-room-wrapper">
     <header>
         <h1>PHÒNG THOÁT HIỂM <span>TOÁN 10</span></h1>
-        <div class="subtitle">CHƯƠNG 4 – BÀI 10: VECTƠ TRONG MẶT PHẲNG TỌA ĐỘ OXY</div>
+        <div class="subtitle">CHƯƠNG 4 – BÀI 11: TÍCH VÔ HƯỚNG CỦA HAI VÉCTƠ</div>
     </header>
 
     <section class="dashboard">
@@ -386,7 +386,7 @@
         <div class="workspace-panel">
             <div class="panel-title">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                Hệ thống Ổ Khóa Lý Thuyết Tọa Độ Vectơ
+                Hệ thống Ổ Khóa Lý Thuyết Tích Vô Hướng
             </div>
 
             <div class="locks-grid">
@@ -459,7 +459,7 @@
         <div class="success-box">
             <h2 class="overlay-title success-text">ESCAPE SUCCESS!</h2>
             <div class="door-container"><svg class="door-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z"/></svg></div>
-            <p class="overlay-desc">Chúc mừng bạn đã mở khóa thành công cả 4 ổ khóa kiến thức! Giờ hãy tiến vào phần Luyện tập Bài 10: Vectơ trong mặt phẳng tọa độ $Oxy$.</p>
+            <p class="overlay-desc">Chúc mừng bạn đã mở khóa thành công cả 4 ổ khóa lý thuyết! Giờ hãy tiến vào phần Luyện tập Bài 11: Tích vô hướng của hai véctơ.</p>
             <div style="font-family: 'Share Tech Mono', monospace; font-size: 1.4rem; color: #ffcc00; margin: 10px 0;" id="success-score">ĐIỂM SỐ CHUNG CUỘC: 100/100</div>
             <button class="btn-action btn-restart" onclick="transitionToQuiz()">TIẾN VÀO LÀM BÀI LUYỆN TẬP</button>
         </div>
@@ -476,19 +476,19 @@
   </div>
 
   <!-- ========================================================
-       GIAI ĐOẠN 2: LUYỆN TẬP BÀI 10 - TỌA ĐỘ VECTƠ (19 CÂU)
+       GIAI ĐOẠN 2: LUYỆN TẬP BÀI 11 - TÍCH VÔ HƯỚNG (28 CÂU)
   ======================================================== -->
   <div id="quiz-app-wrapper">
     <div class="container">
       <div class="exam-header">
         <div class="header-left">
-          <h3>CHƯƠNG 4 – BÀI 10: LUYỆN TẬP</h3>
-          <h2>VECTƠ TRONG MẶT PHẲNG TỌA ĐỘ OXY</h2>
-          <p style="margin-top: 8px; font-size: 13px; border: 1px dashed var(--primary-color); padding: 2px 6px; display: inline-block;">(19 CÂU HỎI – QUY ĐỔI THANG ĐIỂM 10)</p>
+          <h3>CHƯƠNG 4 – BÀI 11: LUYỆN TẬP</h3>
+          <h2>TÍCH VÔ HƯỚNG CỦA HAI VÉCTƠ</h2>
+          <p style="margin-top: 8px; font-size: 13px; border: 1px dashed var(--primary-color); padding: 2px 6px; display: inline-block;">(28 CÂU HỎI – QUY ĐỔI THANG ĐIỂM 10)</p>
         </div>
         <div class="header-right">
           <h2>MÔN TOÁN HỌC KHỐI 10</h2>
-          <p><b>Thời gian làm bài: 45 phút</b> (có thể điều chỉnh tối đa 90 phút)</p>
+          <p><b>Thời gian làm bài: 60 phút</b> (có thể điều chỉnh tối đa 90 phút)</p>
           <p style="font-size: 12px; color: #64748b;">Tự động chấm điểm chi tiết và phân tích kỹ năng làm bài</p>
         </div>
       </div>
@@ -500,15 +500,15 @@
       </div>
 
       <div id="welcome-screen" class="welcome-screen">
-        <h1>BÀI LUYỆN TẬP TƯƠNG TÁC – TỌA ĐỘ VECTƠ</h1>
-        <p>Chào mừng bạn đã vượt qua Phòng thoát hiểm. Bộ bài tập gồm 19 câu bám sát tài liệu Bài 10: 11 câu Nhiều lựa chọn (Phần I), 4 câu Đúng/Sai (Phần II) và 4 câu Trả lời ngắn (Phần III).</p>
+        <h1>BÀI LUYỆN TẬP TƯƠNG TÁC – TÍCH VÔ HƯỚNG</h1>
+        <p>Chào mừng bạn đã vượt qua Phòng thoát hiểm. Bộ bài tập gồm 28 câu bám sát tài liệu Bài 11: 18 câu Nhiều lựa chọn (Phần I), 4 câu Đúng/Sai (Phần II) và 6 câu Trả lời ngắn (Phần III).</p>
         
         <div class="form-group"><label for="student-name">Họ và tên học sinh *</label><input type="text" id="student-name" placeholder="Ví dụ: Nguyễn Văn A" required></div>
         <div class="form-group"><label for="student-class">Lớp học *</label><input type="text" id="student-class" placeholder="Ví dụ: 10A1" required></div>
         <div class="form-group"><label for="student-stt">Số thứ tự (STT) hoặc Mã số học sinh</label><input type="text" id="student-stt" placeholder="Ví dụ: 15"></div>
         <div class="timer-slider-container">
-          <label for="time-limit"><span>Thời gian làm bài tối đa:</span><span id="slider-val">45 phút</span></label>
-          <input type="range" id="time-limit" class="timer-slider" min="5" max="90" value="45" step="5">
+          <label for="time-limit"><span>Thời gian làm bài tối đa:</span><span id="slider-val">60 phút</span></label>
+          <input type="range" id="time-limit" class="timer-slider" min="10" max="90" value="60" step="5">
           <p style="font-size: 11px; color: #64748b; margin-top: 5px; font-style: italic;">Bạn có thể kéo thanh trượt để điều chỉnh thời gian làm bài (tối đa 90 phút).</p>
         </div>
         <button id="start-btn" class="btn" style="font-size: 18px; padding: 15px 40px; margin-top: 15px;">BẮT ĐẦU LÀM BÀI</button>
@@ -516,7 +516,7 @@
 
       <div id="quiz-interface" class="quiz-interface">
         <div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 5px; font-weight: bold; color: var(--primary-color);">
-          <span>Tiến trình hoàn thành: <span id="progress-text-quiz">0/19</span> câu</span>
+          <span>Tiến trình hoàn thành: <span id="progress-text-quiz">0/28</span> câu</span>
           <span>Tỉ lệ: <span id="progress-percent-quiz">0%</span></span>
         </div>
         <div class="progress-bar-container"><div id="progress-bar-quiz" class="progress-bar"></div></div>
@@ -541,7 +541,7 @@
           <div class="control-panel">
             <div>
               <div style="font-weight: bold; color: var(--primary-color); margin-bottom: 8px; text-align: center;">THỜI GIAN CÒN LẠI</div>
-              <div id="timer" class="timer-display">45:00</div>
+              <div id="timer" class="timer-display">60:00</div>
               <div style="font-weight: bold; color: var(--primary-color); margin-bottom: 10px; font-size: 14px;">PHIẾU TRẢ LỜI ĐIỆN TỬ</div>
               <div id="question-grid" class="question-grid"></div>
             </div>
@@ -552,7 +552,7 @@
 
       <div id="results-screen" class="results-screen">
         <div class="results-header">
-          <h1 style="color: var(--primary-color); margin-bottom: 15px;">KẾT QUẢ LUYỆN TẬP – BÀI 10: TỌA ĐỘ VECTƠ</h1>
+          <h1 style="color: var(--primary-color); margin-bottom: 15px;">KẾT QUẢ LUYỆN TẬP – BÀI 11: TÍCH VÔ HƯỚNG</h1>
           <div class="score-banner">
             <div id="score" class="score-num">0.00</div>
             <div style="font-size: 14px; color: var(--primary-color); font-weight: bold; text-transform: uppercase;">Điểm / 10</div>
@@ -564,7 +564,7 @@
         <div class="stats-grid">
           <div class="stat-card"><div class="stat-label">Học sinh</div><div id="res-name" class="stat-val">--</div></div>
           <div class="stat-card"><div class="stat-label">Lớp học</div><div id="res-class" class="stat-val">--</div></div>
-          <div class="stat-card"><div class="stat-label">Số câu đã làm</div><div id="res-answered" class="stat-val">0 / 19 câu</div></div>
+          <div class="stat-card"><div class="stat-label">Số câu đã làm</div><div id="res-answered" class="stat-val">0 / 28 câu</div></div>
           <div class="stat-card"><div class="stat-label">Tỉ lệ đúng hoàn toàn</div><div id="res-accuracy" class="stat-val">0%</div></div>
         </div>
 
@@ -629,7 +629,7 @@
     }
 
     // ==========================================
-    // MODULE 1: ESCAPE ROOM (LÝ THUYẾT TỌA ĐỘ VECTƠ OXY)
+    // MODULE 1: ESCAPE ROOM (LÝ THUYẾT TÍCH VÔ HƯỚNG)
     // ==========================================
     let escapeScore = 100;
     let activeLock = 1;
@@ -640,43 +640,43 @@
     const locks = {
         1: {
             id: 1,
-            title: "THỬ THÁCH 1: BIỂU DIỄN TỌA ĐỘ VECTƠ",
-            prompt: `Trong mặt phẳng tọa độ $(O; \\vec{i}, \\vec{j})$, cho vectơ $\\vec{u} = 3\\vec{i} - 5\\vec{j}$.<br><br>
-            <strong>Yêu cầu:</strong> Hoành độ của vectơ $\\vec{u}$ bằng bao nhiêu? (Nhập 1 con số).`,
-            answers: ["3"],
+            title: "THỬ THÁCH 1: GÓC GIỮA HAI VECTƠ",
+            prompt: `Cho hai vectơ $\\vec{a}$ và $\\vec{b}$ đều khác vectơ $\\vec{0}$ và <strong>ngược hướng</strong> với nhau.<br><br>
+            <strong>Yêu cầu:</strong> Góc giữa hai vectơ $(\\vec{a}, \\vec{b})$ có số đo bằng bao nhiêu độ? (Chỉ nhập số, không cần kí hiệu độ).`,
+            answers: ["180"],
             unlocked: false,
             clueDigit: "0",
-            hint: "Manh mối: Nếu $\\vec{u} = x\\vec{i} + y\\vec{j}$ thì $x$ là hoành độ và $y$ là tung độ của vectơ $\\vec{u}$."
+            hint: "Manh mối: Hai vectơ cùng hướng có góc $0^\\circ$, hai vectơ ngược hướng tạo thành một góc bẹt."
         },
         2: {
             id: 2,
-            title: "THỬ THÁCH 2: ĐIỂM THUỘC TRỤC TỌA ĐỘ",
-            prompt: `Xét một điểm $M(x; y)$ bất kì nằm trên trục hoành $Ox$ trong mặt phẳng tọa độ $Oxy$.<br><br>
-            <strong>Yêu cầu:</strong> Tung độ $y$ của điểm $M$ luôn bằng bao nhiêu? (Nhập 1 chữ số).`,
+            title: "THỬ THÁCH 2: ĐIỀU KIỆN VUÔNG GÓC",
+            prompt: `Với hai vectơ $\\vec{a}$ và $\\vec{b}$ khác vectơ $\\vec{0}$, điều kiện cần và đủ để $\\vec{a} \\perp \\vec{b}$ là tích vô hướng $\\vec{a} \\cdot \\vec{b}$ bằng bao nhiêu?<br><br>
+            <strong>Yêu cầu:</strong> Nhập 1 chữ số duy nhất.`,
             answers: ["0"],
             unlocked: false,
             clueDigit: "0",
-            hint: "Manh mối: Mọi điểm nằm trên trục hoành $Ox$ đều có dạng $M(x; 0)$."
+            hint: "Manh mối: Khi hai vectơ vuông góc thì $(\\vec{a}, \\vec{b}) = 90^\\circ$, mà $\\cos 90^\\circ$ bằng mấy?"
         },
         3: {
             id: 3,
-            title: "THỬ THÁCH 3: TỌA ĐỘ VECTƠ QUA HAI ĐIỂM",
-            prompt: `Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(1; 2)$ và $B(5; 6)$.<br><br>
-            <strong>Yêu cầu:</strong> Tính tung độ của vectơ $\\overrightarrow{AB}$ (Nhập 1 con số).`,
-            answers: ["4"],
+            title: "THỬ THÁCH 3: BÌNH PHƯƠNG VÔ HƯỚNG",
+            prompt: `Biết độ dài của vectơ $\\vec{a}$ là $|\\vec{a}| = 4$.<br><br>
+            <strong>Yêu cầu:</strong> Tính bình phương vô hướng $\\vec{a}^2$ (Nhập 1 số nguyên).`,
+            answers: ["16"],
             unlocked: false,
             clueDigit: "0",
-            hint: "Manh mối: Tọa độ $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$. Lấy tung độ điểm sau trừ tung độ điểm đầu."
+            hint: "Manh mối: Bình phương vô hướng bằng bình phương độ dài: $\\vec{a}^2 = |\\vec{a}|^2$."
         },
         4: {
             id: 4,
-            title: "THỬ THÁCH 4: TỌA ĐỘ TRUNG ĐIỂM",
-            prompt: `Trong mặt phẳng $Oxy$, cho hai điểm $A(2; 0)$ và $B(8; 4)$. Gọi $I$ là trung điểm của đoạn thẳng $AB$.<br><br>
-            <strong>Yêu cầu:</strong> Hoành độ $x_I$ của trung điểm $I$ bằng bao nhiêu? (Nhập 1 số nguyên).`,
-            answers: ["5"],
+            title: "THỬ THÁCH 4: BIỂU THỨC TỌA ĐỘ",
+            prompt: `Trong mặt phẳng tọa độ $Oxy$, cho hai vectơ $\\vec{a} = (2; 3)$ và $\\vec{b} = (1; 2)$.<br><br>
+            <strong>Yêu cầu:</strong> Tính tích vô hướng $\\vec{a} \\cdot \\vec{b}$ (Nhập 1 số nguyên).`,
+            answers: ["8"],
             unlocked: false,
             clueDigit: "0",
-            hint: "Manh mối: Hoành độ trung điểm $x_I = \\dfrac{x_A + x_B}{2}$."
+            hint: "Manh mối: Áp dụng biểu thức tọa độ $\\vec{a} \\cdot \\vec{b} = a_1 b_1 + a_2 b_2$."
         }
     };
 
@@ -812,246 +812,360 @@
     // MODULE 2: HÌNH VẼ SVG MINH HỌA TỪ TỆP PDF
     // ==========================================
     const svgDatabase = {
-      // Câu 8: Mặt phẳng tọa độ Oxy, điểm A(0;1) và vectơ vận tốc v = (2;4)
-      q8_ship: `<svg width="260" height="250" viewBox="0 0 260 250" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
-        <defs><marker id="arr8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L8,5 L0,8.5 z" fill="#1e293b"/></marker></defs>
-        <!-- O(40, 215), mỗi đơn vị = 36px -->
-        <g stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4">
-          <line x1="76" y1="20" x2="76" y2="232"/><line x1="112" y1="20" x2="112" y2="232"/>
-          <line x1="148" y1="20" x2="148" y2="232"/><line x1="184" y1="20" x2="184" y2="232"/>
-          <line x1="220" y1="20" x2="220" y2="232"/>
-          <line x1="20" y1="179" x2="245" y2="179"/><line x1="20" y1="143" x2="245" y2="143"/>
-          <line x1="20" y1="107" x2="245" y2="107"/><line x1="20" y1="71" x2="245" y2="71"/>
-          <line x1="20" y1="35" x2="245" y2="35"/>
-        </g>
-        <!-- Trục Ox, Oy -->
-        <line x1="15" y1="215" x2="248" y2="215" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr8)"/>
-        <line x1="40" y1="238" x2="40" y2="14" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr8)"/>
-        <!-- Vectơ v = (2; 4) từ (40, 215) đến (112, 71) -->
-        <line x1="40" y1="215" x2="112" y2="71" stroke="#123B75" stroke-width="2.2" marker-end="url(#arr8)"/>
-        <!-- Điểm A(0; 1) -> (40, 179) -->
-        <circle cx="40" cy="179" r="4" fill="#dc2626"/>
-        <text x="236" y="233" font-family="Times New Roman" font-size="16" font-style="italic">x</text>
-        <text x="50" y="25" font-family="Times New Roman" font-size="16" font-style="italic">y</text>
-        <text x="22" y="208" font-family="Times New Roman" font-size="15" font-style="italic">O</text>
-        <text x="19" y="175" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold" fill="#dc2626">A</text>
-        <text x="120" y="92" font-family="Times New Roman" font-size="17" font-style="italic" font-weight="bold" fill="#123B75">v&#8407;</text>
+      // Câu 12: Tam giác ABC vuông tại A, góc B = 50°
+      q12_tri: `<svg width="240" height="190" viewBox="0 0 240 190" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
+        <polygon points="35,160 205,160 35,35" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+        <polyline points="35,146 49,146 49,160" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+        <path d="M 173,160 A 32,32 0 0,1 179.2,141.1" fill="none" stroke="#ef4444" stroke-width="1.3"/>
+        <circle cx="35" cy="160" r="3" fill="#1e293b"/>
+        <circle cx="205" cy="160" r="3" fill="#1e293b"/>
+        <circle cx="35" cy="35" r="3" fill="#1e293b"/>
+        <text x="24" y="178" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">A</text>
+        <text x="200" y="178" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">B</text>
+        <text x="26" y="26" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">C</text>
+        <text x="148" y="152" font-family="Arial" font-size="12" font-weight="bold" fill="#ef4444">50°</text>
       </svg>`,
 
-      // Câu 19: Ba vectơ lực F1 (15N), F2 (12N, 30° trên), F3 (8N, 45° dưới)
-      q19_forces: `<svg width="280" height="200" viewBox="0 0 280 200" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
-        <defs><marker id="arr19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L8,5 L0,8.5 z" fill="#123B75"/></marker></defs>
-        <!-- Gốc O(45, 100) -->
-        <!-- F1: 15N -> dài 195px sang phải (240, 100) -->
-        <line x1="45" y1="100" x2="242" y2="100" stroke="#123B75" stroke-width="2.2" marker-end="url(#arr19)"/>
-        <!-- F2: 12N, 30° lên -> dài 156px -> (45 + 135, 100 - 78) = (180, 22) -->
-        <line x1="45" y1="100" x2="180" y2="22" stroke="#123B75" stroke-width="2.2" marker-end="url(#arr19)"/>
-        <!-- F3: 8N, 45° xuống -> dài 108px -> (45 + 76, 100 + 76) = (121, 176) -->
-        <line x1="45" y1="100" x2="121" y2="176" stroke="#123B75" stroke-width="2.2" marker-end="url(#arr19)"/>
-        <!-- Cung góc 30° và 45° -->
-        <path d="M 92,100 A 47,47 0 0,0 85.7,76.5" fill="none" stroke="#ef4444" stroke-width="1.4"/>
-        <path d="M 87,100 A 42,42 0 0,1 74.7,129.7" fill="none" stroke="#0284c7" stroke-width="1.4"/>
-        <circle cx="45" cy="100" r="3.5" fill="#1e293b"/>
-        <!-- Nhãn -->
-        <text x="235" y="90" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold" fill="#123B75">F&#8407;<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
-        <text x="184" y="25" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold" fill="#123B75">F&#8407;<tspan dy="4" font-size="11" font-style="normal">2</tspan></text>
-        <text x="128" y="180" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold" fill="#123B75">F&#8407;<tspan dy="4" font-size="11" font-style="normal">3</tspan></text>
-        <text x="97" y="92" font-family="Arial" font-size="12" font-weight="bold" fill="#ef4444">30°</text>
-        <text x="86" y="128" font-family="Arial" font-size="12" font-weight="bold" fill="#0284c7">45°</text>
+      // Câu 13: Hình vuông ABCD có hai đường chéo
+      q13_sq: `<svg width="200" height="200" viewBox="0 0 200 200" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
+        <rect x="35" y="35" width="130" height="130" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+        <line x1="35" y1="35" x2="165" y2="165" stroke="#123B75" stroke-width="1.4"/>
+        <line x1="35" y1="165" x2="165" y2="35" stroke="#123B75" stroke-width="1.4"/>
+        <circle cx="35" cy="35" r="3" fill="#1e293b"/><circle cx="165" cy="35" r="3" fill="#1e293b"/>
+        <circle cx="35" cy="165" r="3" fill="#1e293b"/><circle cx="165" cy="165" r="3" fill="#1e293b"/>
+        <text x="20" y="28" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">A</text>
+        <text x="166" y="28" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">D</text>
+        <text x="20" y="185" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">B</text>
+        <text x="166" y="185" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">C</text>
+      </svg>`,
+
+      // Câu 24: Công sinh bởi lực F kéo vật theo vectơ d, góc 60°
+      q24_work: `<svg width="310" height="175" viewBox="0 0 310 175" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
+        <defs><marker id="arr24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1.5 L8,5 L0,8.5 z" fill="#1e293b"/></marker></defs>
+        <!-- Khối vật -->
+        <rect x="20" y="95" width="84" height="54" fill="#64748b" stroke="#1e293b" stroke-width="1.8"/>
+        <!-- Vectơ d nằm ngang -->
+        <line x1="104" y1="138" x2="292" y2="138" stroke="#1e293b" stroke-width="2" marker-end="url(#arr24)"/>
+        <!-- Vectơ F hợp góc 60° -->
+        <line x1="104" y1="138" x2="162" y2="30" stroke="#123B75" stroke-width="2.2" marker-end="url(#arr24)"/>
+        <!-- Cung góc 60° -->
+        <path d="M 136,138 A 32,32 0 0,0 119.5,110" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="142" y="122" font-family="Arial" font-size="13" font-weight="bold" fill="#ef4444">60°</text>
+        <text x="172" y="38" font-family="Times New Roman" font-size="17" font-style="italic" font-weight="bold" fill="#123B75">F&#8407;</text>
+        <text x="275" y="160" font-family="Times New Roman" font-size="17" font-style="italic" font-weight="bold" fill="#1e293b">d&#8407;</text>
+      </svg>`,
+
+      // Câu 27: Hình thoi ABCD có AC = 8, BD = 6
+      q27_rhombus: `<svg width="280" height="175" viewBox="0 0 280 175" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
+        <polygon points="32,88 140,30 248,88 140,146" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+        <line x1="32" y1="88" x2="248" y2="88" stroke="#123B75" stroke-width="1.4"/>
+        <line x1="140" y1="30" x2="140" y2="146" stroke="#123B75" stroke-width="1.4"/>
+        <circle cx="32" cy="88" r="3" fill="#1e293b"/><circle cx="140" cy="30" r="3" fill="#1e293b"/>
+        <circle cx="248" cy="88" r="3" fill="#1e293b"/><circle cx="140" cy="146" r="3" fill="#1e293b"/>
+        <text x="12" y="93" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">A</text>
+        <text x="135" y="22" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">B</text>
+        <text x="256" y="93" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">C</text>
+        <text x="135" y="166" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">D</text>
+      </svg>`,
+
+      // Câu 28: Hình bình hành ABCD có góc B nhọn
+      q28_para: `<svg width="270" height="165" viewBox="0 0 270 165" style="background:#fff; border:1px solid #cbd5e1; border-radius:6px; max-width:100%; height:auto;">
+        <polygon points="75,38 240,38 195,134 30,134" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+        <circle cx="75" cy="38" r="3" fill="#1e293b"/><circle cx="240" cy="38" r="3" fill="#1e293b"/>
+        <circle cx="195" cy="134" r="3" fill="#1e293b"/><circle cx="30" cy="134" r="3" fill="#1e293b"/>
+        <text x="68" y="28" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">A</text>
+        <text x="234" y="28" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">D</text>
+        <text x="20" y="154" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">B</text>
+        <text x="192" y="154" font-family="Times New Roman" font-size="16" font-style="italic" font-weight="bold">C</text>
       </svg>`
     };
 
     // ==========================================
-    // DỮ LIỆU 19 CÂU HỎI TỪ TỆP "TỌA ĐỘ VECTO.pdf"
+    // DỮ LIỆU 28 CÂU HỎI TỪ TỆP "TICH VO HƯƠNG.pdf"
     // ==========================================
     const questions = [
-      // PHẦN 1: 11 CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (0,25 điểm gốc / câu)
+      // PHẦN 1: 18 CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (0,25đ gốc / câu)
       {
-        id: 1, part: 1, type: "single", level: "Nhận biết", skill: "Tọa độ của vectơ",
-        question: "Trong hệ trục $(O; \\vec{i}, \\vec{j})$, tọa độ của véc-tơ $\\vec{i} - \\vec{j}$ là:",
-        options: ["A. $(-1; 1)$", "B. $(1; 0)$", "C. $(0; 1)$", "D. $(1; -1)$"],
-        correctAnswer: 3,
-        explanation: "Ta viết $\\vec{i} - \\vec{j} = 1\\cdot\\vec{i} + (-1)\\cdot\\vec{j}$. Theo định nghĩa tọa độ vectơ trong hệ trục $(O; \\vec{i}, \\vec{j})$, tọa độ của vectơ này là $(1; -1)$.",
-        reviewHint: "Hệ số đứng trước $\\vec{i}$ là hoành độ, hệ số đứng trước $\\vec{j}$ là tung độ."
-      },
-      {
-        id: 2, part: 1, type: "single", level: "Nhận biết", skill: "Tọa độ vectơ qua hai điểm",
-        question: "Trong hệ trục tọa độ $Oxy$, cho hai điểm $A(2; -1)$, $B(4; 3)$. Tọa độ của véc-tơ $\\overrightarrow{AB}$ bằng:",
-        options: ["A. $\\overrightarrow{AB} = (2; 4)$", "B. $\\overrightarrow{AB} = (6; 2)$", "C. $\\overrightarrow{AB} = (-2; -4)$", "D. $\\overrightarrow{AB} = (8; -3)$"],
-        correctAnswer: 0,
-        explanation: "Áp dụng công thức $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A) = (4 - 2; 3 - (-1)) = (2; 4)$.",
-        reviewHint: "Luôn lấy tọa độ điểm cuối trừ tọa độ điểm đầu (Ngọn trừ Gốc)."
-      },
-      {
-        id: 3, part: 1, type: "single", level: "Thông hiểu", skill: "Tọa độ vectơ qua hai điểm",
-        question: "Trong mặt phẳng tọa độ $Oxy$, cho hai véc-tơ $\\overrightarrow{OA} = 2\\vec{i} - \\vec{j}$ và $\\overrightarrow{OB} = 5\\vec{i} + 2\\vec{j}$. Tính tọa độ của véc-tơ $\\overrightarrow{AB}$.",
-        options: ["A. $\\overrightarrow{AB} = (-3; -3)$", "B. $\\overrightarrow{AB} = (2; -1)$", "C. $\\overrightarrow{AB} = (3; 3)$", "D. $\\overrightarrow{AB} = (7; 1)$"],
-        correctAnswer: 2,
-        explanation: "Từ giả thiết suy ra tọa độ $A(2; -1)$ và $B(5; 2)$.<br>Khi đó $\\overrightarrow{AB} = (5 - 2; 2 - (-1)) = (3; 3)$.",
-        reviewHint: "Tọa độ điểm $M$ chính là tọa độ của vectơ $\\overrightarrow{OM}$."
-      },
-      {
-        id: 4, part: 1, type: "single", level: "Thông hiểu", skill: "Tọa độ trung điểm đoạn thẳng",
-        question: "Cho tam giác $ABC$. Gọi $M, N, P$ lần lượt là trung điểm của $BC, CA, AB$. Biết $A(1; 3)$, $B(-3; 3)$, $C(8; 0)$. Giá trị của $x_M + x_N + x_P$ bằng:",
-        options: ["A. $1$", "B. $6$", "C. $2$", "D. $3$"],
+        id: 1, part: 1, type: "single", level: "Nhận biết", skill: "Biểu thức tọa độ tích vô hướng",
+        question: "Cho hai véc-tơ $\\vec{u} = (2; -1)$, $\\vec{v} = (-3; 4)$. Tích vô hướng $\\vec{u} \\cdot \\vec{v}$ là:",
+        options: ["A. $11$", "B. $-10$", "C. $5$", "D. $-2$"],
         correctAnswer: 1,
-        explanation: "Ta có:<br>• $x_M = \\dfrac{x_B + x_C}{2} = \\dfrac{-3 + 8}{2} = 2,5$<br>• $x_N = \\dfrac{x_C + x_A}{2} = \\dfrac{8 + 1}{2} = 4,5$<br>• $x_P = \\dfrac{x_A + x_B}{2} = \\dfrac{1 - 3}{2} = -1$<br>Tổng $x_M + x_N + x_P = 2,5 + 4,5 - 1 = 6$ (hoặc dùng nhanh $x_M + x_N + x_P = x_A + x_B + x_C = 1 - 3 + 8 = 6$).",
-        reviewHint: "Tam giác $MNP$ có cùng trọng tâm với tam giác $ABC$ nên $x_M + x_N + x_P = x_A + x_B + x_C$."
+        explanation: "Áp dụng công thức tọa độ tích vô hướng: $\\vec{u} \\cdot \\vec{v} = 2 \\cdot (-3) + (-1) \\cdot 4 = -6 - 4 = -10$.",
+        reviewHint: "Nhân hoành độ với hoành độ cộng tung độ với tung độ: $u_1 v_1 + u_2 v_2$."
       },
       {
-        id: 5, part: 1, type: "single", level: "Nhận biết", skill: "Tọa độ trọng tâm tam giác",
-        question: "Trong mặt phẳng $Oxy$, cho tam giác $EHF$ có $E(-1; 3)$, $H(3; -4)$, $F(4; 2)$. Tìm tọa độ trọng tâm $G$ của tam giác $EHF$.",
-        options: ["A. $G\\left(\\dfrac{8}{3}; \\dfrac{1}{3}\\right)$", "B. $G\\left(2; \\dfrac{1}{3}\\right)$", "C. $G\\left(\\dfrac{8}{3}; 3\\right)$", "D. $G(2; 3)$"],
-        correctAnswer: 1,
-        explanation: "Áp dụng công thức tọa độ trọng tâm:<br>$x_G = \\dfrac{-1 + 3 + 4}{3} = 2$; $y_G = \\dfrac{3 - 4 + 2}{3} = \\dfrac{1}{3}$. Vậy $G\\left(2; \\dfrac{1}{3}\\right)$.",
-        reviewHint: "Tọa độ trọng tâm bằng trung bình cộng tọa độ 3 đỉnh của tam giác."
-      },
-      {
-        id: 6, part: 1, type: "single", level: "Thông hiểu", skill: "Tọa độ trọng tâm tam giác",
-        question: "Trong mặt phẳng với hệ tọa độ $Oxy$, cho ba điểm $A(1; 2)$, $B(-2; -3)$ và $G(-1; -1)$. Tìm tọa độ điểm $C$ sao cho $G$ là trọng tâm tam giác $ABC$.",
-        options: ["A. $(1; -1)$", "B. $(2; -2)$", "C. $(-1; 1)$", "D. $(-2; -2)$"],
+        id: 2, part: 1, type: "single", level: "Nhận biết", skill: "Biểu thức tọa độ tích vô hướng",
+        question: "Cho hai véc-tơ $\\vec{i}$ và $\\vec{j}$ vuông góc và có độ dài bằng $1$. Xét hai véc-tơ $\\vec{a} = 4\\vec{i} + 6\\vec{j}$ và $\\vec{b} = 3\\vec{i} - 7\\vec{j}$. Tính tích vô hướng $\\vec{a} \\cdot \\vec{b}$.",
+        options: ["A. $\\vec{a} \\cdot \\vec{b} = 30$", "B. $\\vec{a} \\cdot \\vec{b} = 43$", "C. $\\vec{a} \\cdot \\vec{b} = 3$", "D. $\\vec{a} \\cdot \\vec{b} = -30$"],
         correctAnswer: 3,
-        explanation: "Vì $G$ là trọng tâm tam giác $ABC$ nên:<br>• $x_C = 3x_G - x_A - x_B = 3(-1) - 1 - (-2) = -2$.<br>• $y_C = 3y_G - y_A - y_B = 3(-1) - 2 - (-3) = -2$.<br>Vậy $C(-2; -2)$.",
-        reviewHint: "Từ $x_G = \\frac{x_A + x_B + x_C}{3}$ suy ra $x_C = 3x_G - x_A - x_B$."
+        explanation: "Ta có $\\vec{a} = (4; 6)$ và $\\vec{b} = (3; -7)$. Suy ra $\\vec{a} \\cdot \\vec{b} = 4 \\cdot 3 + 6 \\cdot (-7) = 12 - 42 = -30$.",
+        reviewHint: "Chuyển biểu diễn qua $\\vec{i}, \\vec{j}$ về tọa độ rồi áp dụng công thức $a_1 b_1 + a_2 b_2$."
       },
       {
-        id: 7, part: 1, type: "single", level: "Thông hiểu", skill: "Tọa độ trọng tâm tam giác",
-        question: "Trong mặt phẳng $Oxy$, cho $\\triangle MNP$ có $M(1; -1)$, $N(5; -3)$, $P$ thuộc trục $Oy$ và trọng tâm $G$ của $\\triangle MNP$ nằm trên trục $Ox$. Tọa độ điểm $P$ là:",
-        options: ["A. $(0; 2)$", "B. $(2; 4)$", "C. $(2; 0)$", "D. $(0; 4)$"],
+        id: 3, part: 1, type: "single", level: "Thông hiểu", skill: "Biểu thức tọa độ tích vô hướng",
+        question: "Trong mặt phẳng $Oxy$, cho ba điểm $A(3; -1)$, $B(2; 10)$, $C(-4; 2)$. Tính tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.",
+        options: ["A. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -26$", "B. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 26$", "C. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -40$", "D. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 40$"],
         correctAnswer: 3,
-        explanation: "Vì $P \\in Oy$ nên $P(0; y_P)$. Vì trọng tâm $G \\in Ox$ nên tung độ $y_G = 0$.<br>Ta có $y_G = \\dfrac{-1 + (-3) + y_P}{3} = 0 \\Leftrightarrow -4 + y_P = 0 \\Leftrightarrow y_P = 4$. Vậy $P(0; 4)$.",
-        reviewHint: "Điểm thuộc $Oy$ có hoành độ bằng $0$; điểm thuộc $Ox$ có tung độ bằng $0$."
+        explanation: "Tính tọa độ hai vectơ:<br>• $\\overrightarrow{AB} = (2 - 3; 10 - (-1)) = (-1; 11)$.<br>• $\\overrightarrow{AC} = (-4 - 3; 2 - (-1)) = (-7; 3)$.<br>Suy ra $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = (-1)(-7) + 11 \\cdot 3 = 7 + 33 = 40$.",
+        reviewHint: "Tính tọa độ $\\overrightarrow{AB}, \\overrightarrow{AC}$ bằng cách lấy tọa độ điểm cuối trừ điểm đầu."
       },
       {
-        id: 8, part: 1, type: "single", level: "Vận dụng", skill: "Ứng dụng tọa độ vectơ thực tế",
-        question: "Sự chuyển động của một tàu thủy được thể hiện trên một mặt phẳng tọa độ như sau: Tàu khởi hành từ vị trí $A(0; 1)$ chuyển động thẳng đều với vận tốc (tính theo giờ) được biểu thị bởi vectơ $\\vec{v} = (2; 4)$. Xác định vị trí $B$ của tàu (trên mặt phẳng tọa độ) tại thời điểm sau khi khởi hành $2,5$ giờ.",
-        svgKey: "q8_ship",
-        options: ["A. $B(4,5; 6,5)$", "B. $B(5; 9)$", "C. $B(5; 11)$", "D. $B(2; 4)$"],
+        id: 4, part: 1, type: "single", level: "Nhận biết", skill: "Độ dài của vectơ",
+        question: "Trong hệ tọa độ $(O; \\vec{i}, \\vec{j})$, cho véc-tơ $\\vec{a} = -\\dfrac{3}{5}\\vec{i} - \\dfrac{4}{5}\\vec{j}$. Độ dài của véc-tơ $\\vec{a}$ bằng:",
+        options: ["A. $\\dfrac{7}{5}$", "B. $\\dfrac{1}{5}$", "C. $1$", "D. $\\dfrac{6}{5}$"],
         correctAnswer: 2,
-        explanation: "Sau $2,5$ giờ, vectơ dịch chuyển của tàu là $\\overrightarrow{AB} = 2,5\\vec{v} = 2,5(2; 4) = (5; 10)$.<br>Tọa độ vị trí $B$: $x_B = x_A + 5 = 0 + 5 = 5$; $y_B = y_A + 10 = 1 + 10 = 11$. Vậy $B(5; 11)$.",
-        reviewHint: "Độ dịch chuyển sau thời gian $t$ bằng $t \\cdot \\vec{v}$, cộng vào tọa độ điểm xuất phát $A$."
+        explanation: "Ta có $\\vec{a} = \\left(-\\dfrac{3}{5}; -\\dfrac{4}{5}\\right) \\Rightarrow |\\vec{a}| = \\sqrt{\\left(-\\dfrac{3}{5}\\right)^2 + \\left(-\\dfrac{4}{5}\\right)^2} = \\sqrt{\\dfrac{9 + 16}{25}} = \\sqrt{1} = 1$.",
+        reviewHint: "Áp dụng công thức $|\\vec{a}| = \\sqrt{a_1^2 + a_2^2}$."
       },
       {
-        id: 9, part: 1, type: "single", level: "Thông hiểu", skill: "Hai vectơ cùng phương",
-        question: "Trong mặt phẳng tọa độ $Oxy$, cho véc-tơ $\\vec{a} = (-5; 0)$, $\\vec{b} = (4; m)$. Tìm $m$ sao cho hai véc-tơ $\\vec{a}$ và $\\vec{b}$ cùng phương.",
-        options: ["A. $m = -5$", "B. $m = -1$", "C. $m = 0$", "D. $m = 4$"],
-        correctAnswer: 2,
-        explanation: "Hai vectơ $\\vec{a} = (-5; 0)$ và $\\vec{b} = (4; m)$ cùng phương khi và chỉ khi $(-5)\\cdot m - 0 \\cdot 4 = 0 \\Leftrightarrow -5m = 0 \\Leftrightarrow m = 0$.",
-        reviewHint: "Khi một tọa độ bằng $0$, dùng điều kiện tích chéo $a_1 b_2 - a_2 b_1 = 0$ để tránh chia cho $0$."
-      },
-      {
-        id: 10, part: 1, type: "single", level: "Nhận biết", skill: "Phép toán tọa độ vectơ",
-        question: "Trong mặt phẳng tọa độ $Oxy$, cho $\\vec{a} = (1; 2)$, $\\vec{b} = (-2; 1)$, $\\vec{c} = (3; -1)$. Tính tọa độ của véc-tơ $\\vec{x} = 2\\vec{a} + \\vec{b} - \\vec{c}$.",
-        options: ["A. $(3; 6)$", "B. $(-3; 6)$", "C. $(-3; -6)$", "D. $(3; -6)$"],
-        correctAnswer: 1,
-        explanation: "Ta có $2\\vec{a} = (2; 4)$.<br>Suy ra $\\vec{x} = (2 + (-2) - 3; 4 + 1 - (-1)) = (-3; 6)$.",
-        reviewHint: "Thực hiện phép tính tách riêng từng thành phần hoành độ và tung độ."
-      },
-      {
-        id: 11, part: 1, type: "single", level: "Vận dụng", skill: "Phân tích vectơ theo hai vectơ không cùng phương",
-        question: "Cho ba véc-tơ $\\vec{a} = (2; 1)$, $\\vec{b} = (3; 4)$, $\\vec{c} = (7; 2)$. Giá trị của $k, h$ để $\\vec{c} = k\\vec{a} + h\\vec{b}$ là:",
+        id: 5, part: 1, type: "single", level: "Thông hiểu", skill: "Góc giữa hai vectơ theo tọa độ",
+        question: "Trong mặt phẳng $Oxy$, cho hai véc-tơ $\\vec{a} = (-1; 1)$ và $\\vec{b} = (2; 0)$. Tính côsin của góc giữa hai véc-tơ $\\vec{a}$ và $\\vec{b}$.",
         options: [
-          "A. $k = 4,4;\\; h = -0,6$",
-          "B. $k = 3,4;\\; h = -0,2$",
-          "C. $k = 4,6;\\; h = -5,1$",
-          "D. $k = 2,5;\\; h = -1,3$"
+          "A. $\\cos(\\vec{a}, \\vec{b}) = \\dfrac{1}{\\sqrt{2}}$",
+          "B. $\\cos(\\vec{a}, \\vec{b}) = \\dfrac{1}{2}$",
+          "C. $\\cos(\\vec{a}, \\vec{b}) = -\\dfrac{\\sqrt{2}}{2}$",
+          "D. $\\cos(\\vec{a}, \\vec{b}) = -\\dfrac{1}{2\\sqrt{2}}$"
+        ],
+        correctAnswer: 2,
+        explanation: "Ta có $\\vec{a} \\cdot \\vec{b} = (-1)\\cdot 2 + 1 \\cdot 0 = -2$; $|\\vec{a}| = \\sqrt{(-1)^2 + 1^2} = \\sqrt{2}$; $|\\vec{b}| = \\sqrt{2^2 + 0^2} = 2$.<br>Suy ra $\\cos(\\vec{a}, \\vec{b}) = \\dfrac{-2}{\\sqrt{2} \\cdot 2} = -\\dfrac{\\sqrt{2}}{2}$.",
+        reviewHint: "Dùng công thức $\\cos(\\vec{a}, \\vec{b}) = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|}$."
+      },
+      {
+        id: 6, part: 1, type: "single", level: "Thông hiểu", skill: "Biểu thức tọa độ tích vô hướng",
+        question: "Trong mặt phẳng $Oxy$, cho ba véc-tơ $\\vec{a} = (1; 2)$, $\\vec{b} = (4; 3)$ và $\\vec{c} = (2; 3)$. Tính $P = \\vec{a} \\cdot (\\vec{b} + \\vec{c})$.",
+        options: ["A. $P = 18$", "B. $P = 28$", "C. $P = 0$", "D. $P = 20$"],
+        correctAnswer: 0,
+        explanation: "Ta có $\\vec{b} + \\vec{c} = (4 + 2; 3 + 3) = (6; 6)$.<br>Khi đó $P = \\vec{a} \\cdot (\\vec{b} + \\vec{c}) = 1 \\cdot 6 + 2 \\cdot 6 = 18$.",
+        reviewHint: "Cộng tọa độ hai vectơ $\\vec{b} + \\vec{c}$ trước rồi mới lấy tích vô hướng với $\\vec{a}$."
+      },
+      {
+        id: 7, part: 1, type: "single", level: "Thông hiểu", skill: "Điều kiện hai vectơ vuông góc",
+        question: "Trong mặt phẳng $Oxy$, cho hai véc-tơ $\\vec{u} = \\dfrac{1}{2}\\vec{i} - 5\\vec{j}$ và $\\vec{v} = k\\vec{i} - 4\\vec{j}$. Tìm $k$ để véc-tơ $\\vec{u}$ vuông góc với $\\vec{v}$.",
+        options: ["A. $k = -20$", "B. $k = -40$", "C. $k = 20$", "D. $k = 40$"],
+        correctAnswer: 1,
+        explanation: "Ta có $\\vec{u} = \\left(\\dfrac{1}{2}; -5\\right)$ và $\\vec{v} = (k; -4)$.<br>$\\vec{u} \\perp \\vec{v} \\Leftrightarrow \\vec{u} \\cdot \\vec{v} = 0 \\Leftrightarrow \\dfrac{1}{2}k + (-5)(-4) = 0 \\Leftrightarrow \\dfrac{1}{2}k + 20 = 0 \\Leftrightarrow k = -40$.",
+        reviewHint: "Hai vectơ vuông góc khi và chỉ khi $u_1 v_1 + u_2 v_2 = 0$."
+      },
+      {
+        id: 8, part: 1, type: "single", level: "Nhận biết", skill: "Khoảng cách giữa hai điểm",
+        question: "Trong mặt phẳng $Oxy$, tính khoảng cách giữa hai điểm $M(1; -2)$ và $N(-3; 4)$.",
+        options: ["A. $MN = 3\\sqrt{6}$", "B. $MN = 2\\sqrt{13}$", "C. $MN = 6$", "D. $MN = 4$"],
+        correctAnswer: 1,
+        explanation: "Ta có $\\overrightarrow{MN} = (-3 - 1; 4 - (-2)) = (-4; 6)$.<br>Khoảng cách $MN = \\sqrt{(-4)^2 + 6^2} = \\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}$.",
+        reviewHint: "Khoảng cách $MN = \\sqrt{(x_N - x_M)^2 + (y_N - y_M)^2}$."
+      },
+      {
+        id: 9, part: 1, type: "single", level: "Nhận biết", skill: "Định nghĩa tích vô hướng",
+        question: "Cho $\\vec{a}$ và $\\vec{b}$ là hai véc-tơ cùng hướng và đều khác véc-tơ $\\vec{0}$. Mệnh đề nào sau đây đúng?",
+        options: [
+          "A. $\\vec{a} \\cdot \\vec{b} = 0$",
+          "B. $\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}|$",
+          "C. $\\vec{a} \\cdot \\vec{b} = -1$",
+          "D. $\\vec{a} \\cdot \\vec{b} = -|\\vec{a}| \\cdot |\\vec{b}|$"
+        ],
+        correctAnswer: 1,
+        explanation: "Vì $\\vec{a}$ và $\\vec{b}$ cùng hướng nên $(\\vec{a}, \\vec{b}) = 0^\\circ$, suy ra $\\cos(\\vec{a}, \\vec{b}) = \\cos 0^\\circ = 1$. Do đó $\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}|$.",
+        reviewHint: "Cùng hướng thì $\\cos 0^\\circ = 1$; ngược hướng thì $\\cos 180^\\circ = -1$."
+      },
+      {
+        id: 10, part: 1, type: "single", level: "Thông hiểu", skill: "Định nghĩa tích vô hướng",
+        question: "Cho hai véc-tơ $\\vec{a}$ và $\\vec{b}$ thỏa mãn $|\\vec{a}| = 3$, $|\\vec{b}| = 2$ và $\\vec{a} \\cdot \\vec{b} = -3$. Xác định góc $\\alpha$ giữa hai véc-tơ $\\vec{a}$ và $\\vec{b}$.",
+        options: ["A. $\\alpha = 45^\\circ$", "B. $\\alpha = 60^\\circ$", "C. $\\alpha = 120^\\circ$", "D. $\\alpha = 30^\\circ$"],
+        correctAnswer: 2,
+        explanation: "Ta có $\\cos \\alpha = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\dfrac{-3}{3 \\cdot 2} = -\\dfrac{1}{2} \\Rightarrow \\alpha = 120^\\circ$.",
+        reviewHint: "Với $0^\\circ \\le \\alpha \\le 180^\\circ$, $\\cos \\alpha = -\\frac{1}{2}$ ứng với góc tù $120^\\circ$."
+      },
+      {
+        id: 11, part: 1, type: "single", level: "Thông hiểu", skill: "Ứng dụng tích vô hướng trong Vật lí",
+        question: "Một người dùng một lực $\\vec{F}$ có độ lớn là $90\\text{ N}$ làm một vật dịch chuyển một đoạn $100\\text{ m}$. Biết lực $\\vec{F}$ hợp với hướng dịch chuyển một góc $60^\\circ$. Tính công sinh bởi lực $\\vec{F}$.",
+        options: ["A. $4500\\sqrt{3}\\text{ (J)}$", "B. $4500\\text{ (J)}$", "C. $450\\sqrt{3}\\text{ (J)}$", "D. $450\\text{ (J)}$"],
+        correctAnswer: 1,
+        explanation: "Công sinh bởi lực $\\vec{F}$ là $A = \\vec{F} \\cdot \\vec{d} = F \\cdot d \\cdot \\cos 60^\\circ = 90 \\cdot 100 \\cdot \\dfrac{1}{2} = 4500\\text{ (J)}$.",
+        reviewHint: "Công cơ học $A = F \\cdot d \\cdot \\cos(\\vec{F}, \\vec{d})$."
+      },
+      {
+        id: 12, part: 1, type: "single", level: "Thông hiểu", skill: "Góc giữa hai vectơ trong hình học",
+        question: "Tam giác $ABC$ vuông ở $A$ và có góc $\\widehat{B} = 50^\\circ$. Hệ thức nào sau đây <strong>sai</strong>?",
+        svgKey: "q12_tri",
+        options: [
+          "A. $(\\overrightarrow{AC}, \\overrightarrow{CB}) = 40^\\circ$",
+          "B. $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 130^\\circ$",
+          "C. $(\\overrightarrow{BC}, \\overrightarrow{AC}) = 40^\\circ$",
+          "D. $(\\overrightarrow{AB}, \\overrightarrow{CB}) = 50^\\circ$"
         ],
         correctAnswer: 0,
-        explanation: "Đẳng thức $\\vec{c} = k\\vec{a} + h\\vec{b}$ tương đương với hệ phương trình:<br>$\\begin{cases} 2k + 3h = 7 \\\\ k + 4h = 2 \\end{cases} \\Leftrightarrow \\begin{cases} k = 2 - 4h \\\\ 2(2 - 4h) + 3h = 7 \\end{cases} \\Leftrightarrow \\begin{cases} -5h = 3 \\Rightarrow h = -0,6 \\\\ k = 2 - 4(-0,6) = 4,4 \\end{cases}$.",
-        reviewHint: "Chuyển đẳng thức vectơ về hệ phương trình bậc nhất 2 ẩn theo hoành độ và tung độ."
+        explanation: "Tam giác $ABC$ vuông tại $A$ có $\\widehat{B} = 50^\\circ \\Rightarrow \\widehat{C} = 40^\\circ$.<br>Hai vectơ $\\overrightarrow{AC}$ và $\\overrightarrow{CB}$ nối tiếp nhau tại $C$ nên góc giữa chúng là góc kề bù với góc $C$: $(\\overrightarrow{AC}, \\overrightarrow{CB}) = 180^\\circ - 40^\\circ = 140^\\circ \\neq 40^\\circ$. Vậy A sai.",
+        reviewHint: "Luôn đưa hai vectơ về chung điểm gốc (hoặc cùng điểm cuối) mới đọc góc trong tam giác."
+      },
+      {
+        id: 13, part: 1, type: "single", level: "Thông hiểu", skill: "Tích vô hướng trong hình học phẳng",
+        question: "Cho hình vuông $ABCD$ cạnh $a$. Tính $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.",
+        svgKey: "q13_sq",
+        options: [
+          "A. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a^2\\sqrt{2}$",
+          "B. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\dfrac{\\sqrt{2}}{2}a^2$",
+          "C. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a^2$",
+          "D. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\dfrac{1}{2}a^2$"
+        ],
+        correctAnswer: 2,
+        explanation: "Trong hình vuông $ABCD$ cạnh $a$, đường chéo $AC = a\\sqrt{2}$ và $\\widehat{BAC} = 45^\\circ$.<br>Suy ra $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = AB \\cdot AC \\cdot \\cos 45^\\circ = a \\cdot a\\sqrt{2} \\cdot \\dfrac{\\sqrt{2}}{2} = a^2$.",
+        reviewHint: "Cũng có thể tách $\\overrightarrow{AC} = \\overrightarrow{AB} + \\overrightarrow{AD}$ rồi nhân với $\\overrightarrow{AB}$ (lưu ý $\\overrightarrow{AB} \\cdot \\overrightarrow{AD} = 0$)."
+      },
+      {
+        id: 14, part: 1, type: "single", level: "Nhận biết", skill: "Tích vô hướng trong hình học phẳng",
+        question: "Cho tam giác đều $ABC$ có cạnh bằng $a$. Tính tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.",
+        options: [
+          "A. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -\\dfrac{a^2\\sqrt{3}}{2}$",
+          "B. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -\\dfrac{a^2}{2}$",
+          "C. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 2a^2$",
+          "D. $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\dfrac{a^2}{2}$"
+        ],
+        correctAnswer: 3,
+        explanation: "Tam giác $ABC$ đều cạnh $a$ có $AB = AC = a$ và $\\widehat{BAC} = 60^\\circ$.<br>Do đó $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a \\cdot a \\cdot \\cos 60^\\circ = \\dfrac{a^2}{2}$.",
+        reviewHint: "Hai vectơ $\\overrightarrow{AB}, \\overrightarrow{AC}$ đã chung gốc $A$ nên góc giữa chúng đúng bằng $60^\\circ$."
+      },
+      {
+        id: 15, part: 1, type: "single", level: "Thông hiểu", skill: "Tích vô hướng trong hình học phẳng",
+        question: "Cho tam giác $ABC$ có $AB = 5$, $AC = 8$, $BC = 7$. Tính $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.",
+        options: ["A. $10$", "B. $-20$", "C. $20$", "D. $40$"],
+        correctAnswer: 2,
+        explanation: "Từ đẳng thức $\\overrightarrow{BC}^2 = (\\overrightarrow{AC} - \\overrightarrow{AB})^2 = AC^2 + AB^2 - 2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$, suy ra:<br>$\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\dfrac{AB^2 + AC^2 - BC^2}{2} = \\dfrac{5^2 + 8^2 - 7^2}{2} = \\dfrac{25 + 64 - 49}{2} = 20$.",
+        reviewHint: "Công thức tính nhanh tích vô hướng theo 3 cạnh tam giác: $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = \\dfrac{AB^2 + AC^2 - BC^2}{2}$."
+      },
+      {
+        id: 16, part: 1, type: "single", level: "Vận dụng", skill: "Góc giữa hai vectơ theo tọa độ",
+        question: "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A(6; 0)$, $B(3; 1)$, $C(-1; -1)$. Tính số đo góc $B$.",
+        options: ["A. $\\widehat{B} = 15^\\circ$", "B. $\\widehat{B} = 60^\\circ$", "C. $\\widehat{B} = 120^\\circ$", "D. $\\widehat{B} = 135^\\circ$"],
+        correctAnswer: 3,
+        explanation: "Ta có $\\overrightarrow{BA} = (3; -1)$ và $\\overrightarrow{BC} = (-4; -2)$.<br>$\\cos B = \\dfrac{\\overrightarrow{BA} \\cdot \\overrightarrow{BC}}{|\\overrightarrow{BA}| \\cdot |\\overrightarrow{BC}|} = \\dfrac{3(-4) + (-1)(-2)}{\\sqrt{3^2 + (-1)^2} \\cdot \\sqrt{(-4)^2 + (-2)^2}} = \\dfrac{-10}{\\sqrt{10} \\cdot \\sqrt{20}} = -\\dfrac{\\sqrt{2}}{2} \\Rightarrow \\widehat{B} = 135^\\circ$.",
+        reviewHint: "Góc $B$ của tam giác $ABC$ chính là góc giữa hai vectơ chung gốc $\\overrightarrow{BA}$ và $\\overrightarrow{BC}$."
+      },
+      {
+        id: 17, part: 1, type: "single", level: "Thông hiểu", skill: "Khoảng cách giữa hai điểm",
+        question: "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A(1; 4)$, $B(3; 2)$, $C(5; 4)$. Tính chu vi $P$ của tam giác đã cho.",
+        options: ["A. $P = 4 + 2\\sqrt{2}$", "B. $P = 4 + 4\\sqrt{2}$", "C. $P = 8 + 8\\sqrt{2}$", "D. $P = 2 + 2\\sqrt{2}$"],
+        correctAnswer: 1,
+        explanation: "Tính độ dài ba cạnh:<br>• $AB = \\sqrt{(3-1)^2 + (2-4)^2} = \\sqrt{8} = 2\\sqrt{2}$.<br>• $BC = \\sqrt{(5-3)^2 + (4-2)^2} = \\sqrt{8} = 2\\sqrt{2}$.<br>• $AC = \\sqrt{(5-1)^2 + (4-4)^2} = 4$.<br>Chu vi $P = AB + BC + AC = 4 + 4\\sqrt{2}$.",
+        reviewHint: "Chu vi tam giác bằng tổng độ dài 3 cạnh $AB + BC + CA$."
+      },
+      {
+        id: 18, part: 1, type: "single", level: "Vận dụng", skill: "Điều kiện hai vectơ vuông góc",
+        question: "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(2; 2)$, $B(5; -2)$. Tìm điểm $M$ thuộc trục hoành sao cho $\\widehat{AMB} = 90^\\circ$.",
+        options: ["A. $M(1; 6)$", "B. $M(6; 0)$", "C. $M(0; 6)$", "D. $M(0; 1)$"],
+        correctAnswer: 1,
+        explanation: "Vì $M \\in Ox$ nên $M(x; 0)$. Ta có $\\overrightarrow{MA} = (2 - x; 2)$ và $\\overrightarrow{MB} = (5 - x; -2)$.<br>$\\widehat{AMB} = 90^\\circ \\Leftrightarrow \\overrightarrow{MA} \\cdot \\overrightarrow{MB} = 0 \\Leftrightarrow (2 - x)(5 - x) - 4 = 0 \\Leftrightarrow x^2 - 7x + 6 = 0 \\Leftrightarrow x = 1$ hoặc $x = 6$.<br>Suy ra $M(1; 0)$ hoặc $M(6; 0)$. Đối chiếu đáp án, chọn B.",
+        reviewHint: "Điểm thuộc trục hoành có dạng $M(x; 0)$; $\\widehat{AMB} = 90^\\circ \\Leftrightarrow \\overrightarrow{MA} \\cdot \\overrightarrow{MB} = 0$."
       },
 
-      // PHẦN 2: 4 CÂU TRẮC NGHIỆM ĐÚNG SAI (Tối đa 1,0 điểm gốc / câu)
+      // PHẦN 2: 4 CÂU TRẮC NGHIỆM ĐÚNG SAI (Tối đa 1,0đ gốc / câu)
       {
-        id: 12, part: 2, type: "tf", level: "Thông hiểu", skill: "Phép toán tọa độ vectơ",
-        question: "Trong mặt phẳng $Oxy$, cho $\\vec{a} = \\vec{j} + 2\\vec{i}$, $\\vec{b} = (-3; 4)$, $\\vec{c} = (-4; 9)$. Xét tính đúng sai của các khẳng định sau:",
+        id: 19, part: 2, type: "tf", level: "Thông hiểu", skill: "Biểu thức tọa độ và góc giữa hai vectơ",
+        question: "Trong mặt phẳng $Oxy$, cho hai véc-tơ $\\vec{a} = 4\\vec{i} + 3\\vec{j}$ và $\\vec{b} = \\vec{i} + 7\\vec{j}$. Xét tính đúng sai của các khẳng định sau:",
         subQuestions: [
-          { text: "a) Tọa độ $\\vec{a} = (1; 2)$.", correctAnswer: "S" },
-          { text: "b) $\\vec{a} + \\vec{b} = (-1; 5)$.", correctAnswer: "D" },
-          { text: "c) $2\\vec{a} - \\vec{b} + 3\\vec{c} = (-5; -25)$.", correctAnswer: "S" },
-          { text: "d) Hai số thực $m, n$ thỏa mãn $m\\vec{a} + n\\vec{b} = \\vec{c}$ thì $m^2 + n^2 = 1$.", correctAnswer: "S" }
+          { text: "a) $|\\vec{a}| = 7$.", correctAnswer: "S" },
+          { text: "b) $|\\vec{b}| = 5\\sqrt{2}$.", correctAnswer: "D" },
+          { text: "c) $\\vec{a} \\cdot \\vec{b} = 14$.", correctAnswer: "S" },
+          { text: "d) $(\\vec{a}, \\vec{b}) = 45^\\circ$.", correctAnswer: "D" }
         ],
-        explanation: "a) SAI: Chú ý thứ tự vectơ đơn vị! $\\vec{a} = \\vec{j} + 2\\vec{i} = 2\\vec{i} + 1\\vec{j} \\Rightarrow \\vec{a} = (2; 1)$.<br>b) ĐÚNG: $\\vec{a} + \\vec{b} = (2 - 3; 1 + 4) = (-1; 5)$.<br>c) SAI: $2\\vec{a} - \\vec{b} + 3\\vec{c} = (4 + 3 - 12; 2 - 4 + 27) = (-5; 25) \\neq (-5; -25)$.<br>d) SAI: Giải hệ $\\begin{cases} 2m - 3n = -4 \\\\ m + 4n = 9 \\end{cases} \\Leftrightarrow \\begin{cases} m = 1 \\\\ n = 2 \\end{cases} \\Rightarrow m^2 + n^2 = 1^2 + 2^2 = 5 \\neq 1$.",
-        reviewHint: "Cẩn thận bẫy đổi vị trí $\\vec{j} + 2\\vec{i}$: hoành độ luôn là hệ số của $\\vec{i}$."
+        explanation: "Ta có $\\vec{a} = (4; 3)$ và $\\vec{b} = (1; 7)$.<br>a) SAI: $|\\vec{a}| = \\sqrt{4^2 + 3^2} = 5 \\neq 7$.<br>b) ĐÚNG: $|\\vec{b}| = \\sqrt{1^2 + 7^2} = \\sqrt{50} = 5\\sqrt{2}$.<br>c) SAI: $\\vec{a} \\cdot \\vec{b} = 4 \\cdot 1 + 3 \\cdot 7 = 25 \\neq 14$.<br>d) ĐÚNG: $\\cos(\\vec{a}, \\vec{b}) = \\dfrac{25}{5 \\cdot 5\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2} \\Rightarrow (\\vec{a}, \\vec{b}) = 45^\\circ$.",
+        reviewHint: "Kiểm tra cẩn thận độ dài $|\\vec{a}| = \\sqrt{a_1^2 + a_2^2}$ (không phải $a_1 + a_2$)."
       },
       {
-        id: 13, part: 2, type: "tf", level: "Thông hiểu", skill: "Phép toán & phân tích vectơ",
-        question: "Cho ba véc-tơ $\\vec{a} = (1; 2)$, $\\vec{b} = (-3; 1)$, $\\vec{c} = (-3; 4)$. Xét tính đúng sai của các khẳng định sau:",
+        id: 20, part: 2, type: "tf", level: "Thông hiểu", skill: "Tích vô hướng trong tam giác vuông",
+        question: "Cho tam giác $ABC$ vuông tại $A$, có số đo góc $B$ là $60^\\circ$ và $AB = a$. Xét tính đúng sai của các khẳng định sau:",
         subQuestions: [
-          { text: "a) $\\vec{a}$, $\\vec{b}$ là hai véc-tơ cùng phương.", correctAnswer: "S" },
-          { text: "b) $2\\vec{a} = (2; 4)$.", correctAnswer: "D" },
-          { text: "c) $\\vec{a} + 2\\vec{b} - 3\\vec{c} = (4; -12)$.", correctAnswer: "S" },
-          { text: "d) $\\vec{c} = m\\vec{a} + n\\vec{b}$, khi đó $m + n > 3$.", correctAnswer: "S" }
+          { text: "a) $\\overrightarrow{AC} \\cdot \\overrightarrow{CB} = -3\\sqrt{2}a$.", correctAnswer: "S" },
+          { text: "b) $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 0$.", correctAnswer: "D" },
+          { text: "c) $\\overrightarrow{CA} \\cdot \\overrightarrow{CB} = 3a^2$.", correctAnswer: "D" },
+          { text: "d) $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = -a^2$.", correctAnswer: "D" }
         ],
-        explanation: "a) SAI: Vì $1 \\cdot 1 - 2 \\cdot (-3) = 7 \\neq 0$ nên $\\vec{a}$ và $\\vec{b}$ không cùng phương.<br>b) ĐÚNG: $2\\vec{a} = (2\\cdot 1; 2\\cdot 2) = (2; 4)$.<br>c) SAI: $\\vec{a} + 2\\vec{b} - 3\\vec{c} = (1 - 6 + 9; 2 + 2 - 12) = (4; -8) \\neq (4; -12)$.<br>d) SAI: Hệ $\\begin{cases} m - 3n = -3 \\\\ 2m + n = 4 \\end{cases} \\Leftrightarrow \\begin{cases} m = \\frac{9}{7} \\\\ n = \\frac{10}{7} \\end{cases} \\Rightarrow m + n = \\dfrac{19}{7} \\approx 2,71 < 3$.",
-        reviewHint: "Kiểm tra cẩn thận dấu khi nhân vectơ với số âm và giải chính xác hệ phân số."
+        explanation: "Trong tam giác $ABC$ vuông tại $A$ có $\\widehat{B} = 60^\\circ$, $AB = a$: ta tính được $\\widehat{C} = 30^\\circ$, $BC = 2a$, $AC = a\\sqrt{3}$.<br>a) SAI: $\\overrightarrow{AC} \\cdot \\overrightarrow{CB} = -\\overrightarrow{CA} \\cdot \\overrightarrow{CB} = -a\\sqrt{3} \\cdot 2a \\cdot \\cos 30^\\circ = -3a^2$.<br>b) ĐÚNG: Vì $AB \\perp AC$ nên $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 0$.<br>c) ĐÚNG: $\\overrightarrow{CA} \\cdot \\overrightarrow{CB} = a\\sqrt{3} \\cdot 2a \\cdot \\dfrac{\\sqrt{3}}{2} = 3a^2$.<br>d) ĐÚNG: $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = -\\overrightarrow{BA} \\cdot \\overrightarrow{BC} = -a \\cdot 2a \\cdot \\cos 60^\\circ = -a^2$.",
+        reviewHint: "Đổi dấu trừ khi đảo ngược chiều một vectơ để đưa hai vectơ về chung gốc."
       },
       {
-        id: 14, part: 2, type: "tf", level: "Vận dụng", skill: "Tọa độ điểm và hình học phẳng",
-        question: "Cho ba điểm $A(-3; 4)$, $B(-3; 1)$, $C(1; 2)$. Xét tính đúng sai của các khẳng định sau:",
+        id: 21, part: 2, type: "tf", level: "Thông hiểu", skill: "Tích vô hướng trong hình vuông",
+        question: "Cho hình vuông $ABCD$ có cạnh bằng $a$. Xét tính đúng sai của các khẳng định sau:",
         subQuestions: [
-          { text: "a) $\\overrightarrow{AB} = (0; -3)$.", correctAnswer: "D" },
-          { text: "b) Ba điểm $A, B, C$ lập thành một tam giác.", correctAnswer: "D" },
-          { text: "c) Để $ABCD$ là một hình bình hành thì tọa độ điểm $D$ là $(5; 1)$.", correctAnswer: "S" },
-          { text: "d) Giao điểm của đường thẳng $AC$ và trục hoành là điểm $M(-5; 0)$.", correctAnswer: "S" }
+          { text: "a) $\\overrightarrow{AC} \\cdot \\overrightarrow{BD} = 0$.", correctAnswer: "D" },
+          { text: "b) $(\\overrightarrow{AC}, \\overrightarrow{BC}) = 135^\\circ$.", correctAnswer: "S" },
+          { text: "c) $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a^2$.", correctAnswer: "D" },
+          { text: "d) $\\overrightarrow{AB} \\cdot \\overrightarrow{BD} = -\\dfrac{a^2}{2}$.", correctAnswer: "S" }
         ],
-        explanation: "a) ĐÚNG: $\\overrightarrow{AB} = (-3 - (-3); 1 - 4) = (0; -3)$.<br>b) ĐÚNG: Ta có $\\overrightarrow{AC} = (4; -2)$. Vì $0\\cdot(-2) - (-3)\\cdot 4 = 12 \\neq 0$ nên $\\overrightarrow{AB}, \\overrightarrow{AC}$ không cùng phương, do đó $A, B, C$ không thẳng hàng và lập thành tam giác.<br>c) SAI: $ABCD$ là hình bình hành $\\Leftrightarrow \\overrightarrow{AB} = \\overrightarrow{DC} \\Leftrightarrow D = A + C - B = (1; 5) \\neq (5; 1)$.<br>d) SAI: $M(x; 0) \\in AC \\Leftrightarrow \\overrightarrow{AM} = (x+3; -4)$ cùng phương $\\overrightarrow{AC} = (4; -2) \\Leftrightarrow \\dfrac{x+3}{4} = \\dfrac{-4}{-2} = 2 \\Leftrightarrow x = 5$. Vậy $M(5; 0)$.",
-        reviewHint: "Để $A, C, M$ thẳng hàng thì $\\overrightarrow{AM}$ và $\\overrightarrow{AC}$ cùng phương."
+        explanation: "a) ĐÚNG: Hai đường chéo hình vuông vuông góc với nhau ($AC \\perp BD$) nên $\\overrightarrow{AC} \\cdot \\overrightarrow{BD} = 0$.<br>b) SAI: $(\\overrightarrow{AC}, \\overrightarrow{BC}) = (\\overrightarrow{CA}, \\overrightarrow{CB}) = \\widehat{ACB} = 45^\\circ \\neq 135^\\circ$.<br>c) ĐÚNG: $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = a \\cdot a\\sqrt{2} \\cdot \\cos 45^\\circ = a^2$.<br>d) SAI: $\\overrightarrow{AB} \\cdot \\overrightarrow{BD} = -\\overrightarrow{BA} \\cdot \\overrightarrow{BD} = -a \\cdot a\\sqrt{2} \\cdot \\cos 45^\\circ = -a^2 \\neq -\\dfrac{a^2}{2}$.",
+        reviewHint: "Khi cùng đảo hướng CẢ HAI vectơ thì góc không đổi: $(\\overrightarrow{AC}, \\overrightarrow{BC}) = (\\overrightarrow{CA}, \\overrightarrow{CB})$."
       },
       {
-        id: 15, part: 2, type: "tf", level: "Vận dụng", skill: "Tính độ dài, chu vi và diện tích tam giác",
-        question: "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ với $A(2; -1)$, $B(1; 4)$, $C(7; 0)$. Xét tính đúng sai của các khẳng định sau:",
+        id: 22, part: 2, type: "tf", level: "Vận dụng", skill: "Tích vô hướng trong tam giác đều",
+        question: "Cho tam giác đều $ABC$ tâm $O$, có độ dài các cạnh bằng $a$. Xét tính đúng sai của các khẳng định sau:",
         subQuestions: [
-          { text: "a) $AB = \\sqrt{26}$.", correctAnswer: "D" },
-          { text: "b) Chu vi tam giác $ABC$ bằng $17,4$ (làm tròn đến hàng phần chục).", correctAnswer: "D" },
-          { text: "c) Tam giác $ABC$ là tam giác đều.", correctAnswer: "S" },
-          { text: "d) Diện tích tam giác $ABC$ bằng $26$.", correctAnswer: "S" }
+          { text: "a) Góc giữa véc-tơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ bằng $60^\\circ$.", correctAnswer: "D" },
+          { text: "b) Góc giữa véc-tơ $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ bằng $60^\\circ$.", correctAnswer: "S" },
+          { text: "c) Tích vô hướng của $\\overrightarrow{OA}$ và $\\overrightarrow{BC}$ bằng $0$.", correctAnswer: "D" },
+          { text: "d) Tích vô hướng của $\\overrightarrow{OA}$ và $\\overrightarrow{OB}$ bằng $-\\dfrac{a^2}{2}$.", correctAnswer: "S" }
         ],
-        explanation: "Ta có $\\overrightarrow{AB} = (-1; 5) \\Rightarrow AB = \\sqrt{26}$; $\\overrightarrow{AC} = (5; 1) \\Rightarrow AC = \\sqrt{26}$; $\\overrightarrow{BC} = (6; -4) \\Rightarrow BC = \\sqrt{52} = 2\\sqrt{13}$.<br>a) ĐÚNG: $AB = \\sqrt{(-1)^2 + 5^2} = \\sqrt{26}$.<br>b) ĐÚNG: Chu vi $= 2\\sqrt{26} + 2\\sqrt{13} \\approx 10,198 + 7,211 = 17,409 \\approx 17,4$.<br>c) SAI: Vì $AB = AC = \\sqrt{26} \\neq BC$ và $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = -5 + 5 = 0$ nên $\\triangle ABC$ vuông cân tại $A$, không đều.<br>d) SAI: Diện tích $S_{\\triangle ABC} = \\dfrac{1}{2} AB \\cdot AC = \\dfrac{1}{2} \\cdot \\sqrt{26} \\cdot \\sqrt{26} = 13 \\neq 26$.",
-        reviewHint: "Khi thấy $AB = AC$ và $AB^2 + AC^2 = BC^2$, tam giác vuông cân tại $A$ nên diện tích bằng $\\frac{1}{2}AB^2$."
+        explanation: "a) ĐÚNG: Chung gốc $A$ nên $(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\widehat{BAC} = 60^\\circ$.<br>b) SAI: $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - \\widehat{ABC} = 120^\\circ \\neq 60^\\circ$.<br>c) ĐÚNG: Vì $O$ là tâm tam giác đều nên $OA \\perp BC \\Rightarrow \\overrightarrow{OA} \\cdot \\overrightarrow{BC} = 0$.<br>d) SAI: Độ dài $OA = OB = \\dfrac{a\\sqrt{3}}{3}$ và $(\\overrightarrow{OA}, \\overrightarrow{OB}) = 120^\\circ$. Suy ra $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = \\dfrac{a^2}{3} \\cdot \\left(-\\dfrac{1}{2}\\right) = -\\dfrac{a^2}{6} \\neq -\\dfrac{a^2}{2}$.",
+        reviewHint: "Tâm $O$ của tam giác đều cạnh $a$ cách mỗi đỉnh một khoảng $OA = OB = OC = \\dfrac{a\\sqrt{3}}{3}$."
       },
 
-      // PHẦN 3: 4 CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN (0,5 điểm gốc / câu)
+      // PHẦN 3: 6 CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN (0,5đ gốc / câu)
       {
-        id: 16, part: 3, type: "short", level: "Nhận biết", skill: "Khoảng cách giữa hai điểm",
-        question: "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $G(-4; -9)$ và $B(-2; -1)$. Tìm độ dài đoạn thẳng $GB$ <em>(kết quả làm tròn đến 2 chữ số thập phân)</em>.",
-        correctAnswer: "8.25",
-        acceptedAnswers: ["8.25", "8,25"],
-        explanation: "Ta có $\\overrightarrow{GB} = (-2 - (-4); -1 - (-9)) = (2; 8)$.<br>Độ dài $GB = \\sqrt{2^2 + 8^2} = \\sqrt{68} = 2\\sqrt{17} \\approx 8,246 \\approx 8,25$.",
-        reviewHint: "Áp dụng công thức $GB = \\sqrt{(x_B - x_G)^2 + (y_B - y_G)^2}$."
+        id: 23, part: 3, type: "short", level: "Thông hiểu", skill: "Điều kiện hai vectơ vuông góc",
+        question: "Trong mặt phẳng $Oxy$, cho $\\vec{u} = \\dfrac{1}{2}\\vec{i} - 5\\vec{j}$ và $\\vec{v} = k\\vec{i} - 4\\vec{j}$. Tìm $k$ để véc-tơ $\\vec{u}$ vuông góc với $\\vec{v}$.",
+        correctAnswer: "-40",
+        acceptedAnswers: ["-40"],
+        explanation: "Ta có $\\vec{u} = \\left(\\dfrac{1}{2}; -5\\right)$, $\\vec{v} = (k; -4)$.<br>Để $\\vec{u} \\perp \\vec{v}$ thì $\\dfrac{1}{2}k + (-5)(-4) = 0 \\Leftrightarrow \\dfrac{1}{2}k + 20 = 0 \\Leftrightarrow k = -40$.",
+        reviewHint: "Giải phương trình $\\vec{u} \\cdot \\vec{v} = 0$ theo tham số $k$."
       },
       {
-        id: 17, part: 3, type: "short", level: "Thông hiểu", skill: "Phép toán tọa độ vectơ",
-        question: "Trong mặt phẳng tọa độ $Oxy$, cho $\\vec{a} = (1; 2)$, $\\vec{b} = (3; 4)$ và $\\vec{c} = (1; 4)$. Tìm giá trị của $k$ thỏa mãn $\\vec{c} = k\\vec{a} - \\vec{b}$.",
-        correctAnswer: "4",
-        acceptedAnswers: ["4"],
-        explanation: "Ta có $\\vec{c} = k\\vec{a} - \\vec{b} \\Leftrightarrow k\\vec{a} = \\vec{c} + \\vec{b} = (1 + 3; 4 + 4) = (4; 8)$.<br>Suy ra $(k; 2k) = (4; 8) \\Leftrightarrow k = 4$.",
-        reviewHint: "Chuyển $\\vec{b}$ sang vế trái để tính $k\\vec{a} = \\vec{c} + \\vec{b}$ rồi so sánh tọa độ."
+        id: 24, part: 3, type: "short", level: "Thông hiểu", skill: "Ứng dụng tích vô hướng trong Vật lí",
+        question: "Tính công sinh bởi một lực $\\vec{F}$ có độ lớn $60\\text{ N}$ kéo một vật di chuyển một véc-tơ $\\vec{d}$ có độ dài $200\\text{ m}$ (đơn vị: Jun). Cho biết $(\\vec{F}, \\vec{d}) = 60^\\circ$.",
+        svgKey: "q24_work",
+        correctAnswer: "6000",
+        acceptedAnswers: ["6000"],
+        explanation: "Công sinh bởi lực $\\vec{F}$ là $A = \\vec{F} \\cdot \\vec{d} = 60 \\cdot 200 \\cdot \\cos 60^\\circ = 60 \\cdot 200 \\cdot \\dfrac{1}{2} = 6000\\text{ (J)}$.",
+        reviewHint: "Công thức $A = F \\cdot d \\cdot \\cos \\alpha$."
       },
       {
-        id: 18, part: 3, type: "short", level: "Vận dụng", skill: "Ứng dụng tọa độ vectơ thực tế",
-        question: "Trên màn hình ra đa của đài kiểm soát (được coi như mặt phẳng tọa độ $Oxy$) với đơn vị trên các trục tính theo ki-lô-mét, một xe thiết giáp chuyển động thẳng đều từ mục tiêu $A(60; 20)$ đến mục tiêu $B(20; 50)$ và thời gian đi quãng đường $AB$ là $3$ giờ. Gọi $M(x_M; y_M)$ là tọa độ của xe thiết giáp tại thời điểm sau khi xuất phát $1$ giờ. Hỏi $y_M$ bằng bao nhiêu?",
-        correctAnswer: "30",
-        acceptedAnswers: ["30"],
-        explanation: "Vì xe chuyển động thẳng đều từ $A$ đến $B$ hết $3$ giờ nên sau $1$ giờ xe đi được $\\dfrac{1}{3}$ quãng đường: $\\overrightarrow{AM} = \\dfrac{1}{3}\\overrightarrow{AB}$.<br>Ta có $\\overrightarrow{AB} = (20 - 60; 50 - 20) = (-40; 30)$.<br>Do đó $y_M - y_A = \\dfrac{1}{3} \\cdot 30 = 10 \\Rightarrow y_M = 20 + 10 = 30$.",
-        reviewHint: "Thiết lập tỉ lệ vectơ $\\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB}$ và chỉ cần tính thành phần tung độ."
+        id: 25, part: 3, type: "short", level: "Vận dụng", skill: "Góc giữa hai vectơ theo tọa độ",
+        question: "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$, biết $A(2; -2)$, $B(3; -4)$, $C(0; -8)$. Góc $A$ của tam giác bằng bao nhiêu độ? <em>(Chỉ nhập số)</em>",
+        correctAnswer: "45",
+        acceptedAnswers: ["45"],
+        explanation: "Ta có $\\overrightarrow{AB} = (1; -2)$ và $\\overrightarrow{AC} = (-2; -6)$.<br>$\\cos A = \\dfrac{1(-2) + (-2)(-6)}{\\sqrt{1^2 + (-2)^2} \\cdot \\sqrt{(-2)^2 + (-6)^2}} = \\dfrac{10}{\\sqrt{5} \\cdot \\sqrt{40}} = \\dfrac{10}{10\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2} \\Rightarrow \\widehat{A} = 45^\\circ$.",
+        reviewHint: "Tính tọa độ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ rồi dùng công thức $\\cos A = \\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{AB\\cdot AC}$."
       },
       {
-        id: 19, part: 3, type: "short", level: "Vận dụng cao", skill: "Tổng hợp lực bằng tọa độ vectơ",
-        question: "Một vật đồng thời bị ba lực tác động: lực tác động thứ nhất $\\vec{F}_1$ có độ lớn là $15\\text{ N}$, lực tác động thứ hai $\\vec{F}_2$ có độ lớn là $12\\text{ N}$, lực tác động thứ ba $\\vec{F}_3$ có độ lớn là $8\\text{ N}$. Các lực này được biểu diễn bằng các véc-tơ như hình bên, với $(\\vec{F}_1, \\vec{F}_2) = 30^\\circ$, $(\\vec{F}_1, \\vec{F}_3) = 45^\\circ$, $(\\vec{F}_2, \\vec{F}_3) = 75^\\circ$. Tính độ lớn lực tổng hợp tác động lên vật <em>(làm tròn kết quả đến hàng đơn vị)</em>.",
-        svgKey: "q19_forces",
-        correctAnswer: "31",
-        acceptedAnswers: ["31"],
-        explanation: "Chọn hệ trục tọa độ $Oxy$ có gốc $O$ tại vị trí vật, tia $Ox$ cùng hướng với $\\vec{F}_1$, $\\vec{F}_2$ ở góc phần tư I và $\\vec{F}_3$ ở góc phần tư IV:<br>• $\\vec{F}_1 = (15; 0)$.<br>• $\\vec{F}_2 = (12\\cos 30^\\circ; 12\\sin 30^\\circ) = (6\\sqrt{3}; 6)$.<br>• $\\vec{F}_3 = (8\\cos 45^\\circ; -8\\sin 45^\\circ) = (4\\sqrt{2}; -4\\sqrt{2})$.<br>Lực tổng hợp $\\vec{F} = \\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3$ có tọa độ:<br>• $F_x = 15 + 6\\sqrt{3} + 4\\sqrt{2} \\approx 31,049$.<br>• $F_y = 6 - 4\\sqrt{2} \\approx 0,343$.<br>Độ lớn $|\\vec{F}| = \\sqrt{F_x^2 + F_y^2} \\approx \\sqrt{964,17} \\approx 31,05 \\approx 31\\text{ (N)}$.",
-        reviewHint: "Gắn hệ trục $Oxy$ với trục $Ox$ dọc theo $\\vec{F}_1$ để chiếu các lực sang tọa độ $(F\\cos\\alpha; \\pm F\\sin\\alpha)$ rồi cộng tọa độ."
+        id: 26, part: 3, type: "short", level: "Vận dụng", skill: "Tích vô hướng trong tam giác đều",
+        question: "Cho tam giác $ABC$ đều cạnh bằng $4$, trọng tâm $G$. Tính $\\overrightarrow{BC} \\cdot \\overrightarrow{CG}$.",
+        correctAnswer: "-8",
+        acceptedAnswers: ["-8"],
+        explanation: "Độ dài đường cao tam giác đều cạnh $4$ là $h = \\dfrac{4\\sqrt{3}}{2} = 2\\sqrt{3} \\Rightarrow CG = \\dfrac{2}{3}h = \\dfrac{4\\sqrt{3}}{3}$.<br>Ta có $\\widehat{BCG} = 30^\\circ \\Rightarrow (\\overrightarrow{BC}, \\overrightarrow{CG}) = 180^\\circ - 30^\\circ = 150^\\circ$.<br>Vậy $\\overrightarrow{BC} \\cdot \\overrightarrow{CG} = 4 \\cdot \\dfrac{4\\sqrt{3}}{3} \\cdot \\cos 150^\\circ = \\dfrac{16\\sqrt{3}}{3} \\cdot \\left(-\\dfrac{\\sqrt{3}}{2}\\right) = -8$.",
+        reviewHint: "Cũng có thể phân tích nhanh $\\overrightarrow{CG} = \\dfrac{1}{3}(\\overrightarrow{CB} + \\overrightarrow{CA})$ rồi nhân vô hướng với $\\overrightarrow{BC}$."
+      },
+      {
+        id: 27, part: 3, type: "short", level: "Vận dụng", skill: "Tích vô hướng trong hình thoi",
+        question: "Cho hình thoi $ABCD$ có $AC = 8$ và $BD = 6$. Tính $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.",
+        svgKey: "q27_rhombus",
+        correctAnswer: "32",
+        acceptedAnswers: ["32"],
+        explanation: "Gọi $O$ là giao điểm hai đường chéo của hình thoi. Ta có $OA = 4$, $OB = 3$ và $AC \\perp BD$ tại $O$.<br>Tách $\\overrightarrow{AB} = \\overrightarrow{AO} + \\overrightarrow{OB}$. Vì $\\overrightarrow{OB} \\perp \\overrightarrow{AC}$ nên $\\overrightarrow{OB} \\cdot \\overrightarrow{AC} = 0$.<br>Do đó $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\overrightarrow{AO} \\cdot \\overrightarrow{AC} = AO \\cdot AC \\cdot \\cos 0^\\circ = 4 \\cdot 8 = 32$.",
+        reviewHint: "Tách $\\overrightarrow{AB} = \\overrightarrow{AO} + \\overrightarrow{OB}$ và tận dụng tính chất vuông góc của hai đường chéo hình thoi."
+      },
+      {
+        id: 28, part: 3, type: "short", level: "Vận dụng cao", skill: "Tích vô hướng và diện tích hình bình hành",
+        question: "Cho hình bình hành $ABCD$ có $AB = 8\\text{ cm}$, $AD = 12\\text{ cm}$, góc $\\widehat{ABC}$ nhọn và diện tích bằng $54\\text{ cm}^2$. Tính $\\cos(\\overrightarrow{AB}, \\overrightarrow{BC})$ <em>(kết quả làm tròn đến 1 chữ số thập phân)</em>.",
+        svgKey: "q28_para",
+        correctAnswer: "-0.8",
+        acceptedAnswers: ["-0.8", "-0,8"],
+        explanation: "Vì $ABCD$ là hình bình hành nên $BC = AD = 12\\text{ cm}$.<br>Diện tích $S_{ABCD} = AB \\cdot BC \\cdot \\sin \\widehat{ABC} \\Rightarrow 8 \\cdot 12 \\cdot \\sin \\widehat{ABC} = 54 \\Rightarrow \\sin \\widehat{ABC} = \\dfrac{54}{96} = \\dfrac{9}{16}$.<br>Vì $\\widehat{ABC}$ là góc nhọn nên $\\cos \\widehat{ABC} = \\sqrt{1 - \\left(\\dfrac{9}{16}\\right)^2} = \\dfrac{5\\sqrt{7}}{16} \\approx 0,827$.<br>Chú ý: Góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - \\widehat{ABC}$ nên $\\cos(\\overrightarrow{AB}, \\overrightarrow{BC}) = -\\cos \\widehat{ABC} \\approx -0,827 \\approx -0,8$.",
+        reviewHint: "Cẩn thận dấu âm: hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ tạo góc kề bù với góc $\\widehat{ABC}$."
       }
     ];
 
-    const MAX_RAW_SCORE = 8.75; // 11*0.25 (2.75) + 4*1.0 (4.0) + 4*0.5 (2.0) = 8.75 -> quy đổi thang 10
+    const MAX_RAW_SCORE = 11.5; // 18*0.25 (4.5) + 4*1.0 (4.0) + 6*0.5 (3.0) = 11.5 -> quy đổi thang 10
     let quizUserInfo = { hoTen: "", lop: "", stt: "" };
     let currentQuestionIndex = 0;
     let userAnswers = {}; 
-    let timeRemaining = 45 * 60; 
+    let timeRemaining = 60 * 60; 
     let timerInterval = null;
     let totalScore = 10;
     let rawQuizScore = 0;
@@ -1151,11 +1265,11 @@
       if (currentBtn) currentBtn.classList.add('current');
 
       if (q.part === 1) {
-          sectionHeader.innerText = "PHẦN I. CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (11 CÂU)";
+          sectionHeader.innerText = "PHẦN I. CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (18 CÂU)";
       } else if (q.part === 2) {
           sectionHeader.innerText = "PHẦN II. CÂU TRẮC NGHIỆM ĐÚNG SAI (4 CÂU)";
       } else if (q.part === 3) {
-          sectionHeader.innerText = "PHẦN III. CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN (4 CÂU)";
+          sectionHeader.innerText = "PHẦN III. CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN (6 CÂU)";
       }
       sectionHeader.style.display = "inline-block";
 
@@ -1351,10 +1465,10 @@
     }
 
     // CHẤM ĐIỂM CHUẨN TRỌNG SỐ 2025/2026 & QUY ĐỔI THANG 10:
-    // Phần I (11 câu): 0,25đ/câu (tối đa 2,75đ)
-    // Phần II (4 câu Đ/S): 1 ý = 0,1đ | 2 ý = 0,25đ | 3 ý = 0,5đ | 4 ý = 1,0đ (tối đa 4,0đ)
-    // Phần III (4 câu TLN): 0,5đ/câu (tối đa 2,0đ)
-    // Tổng gốc tối đa = 8,75đ -> quy đổi về thang điểm 10,00
+    // Phần I (18 câu): 0,25đ/câu (tối đa 4,50đ)
+    // Phần II (4 câu Đ/S): 1 ý = 0,1đ | 2 ý = 0,25đ | 3 ý = 0,5đ | 4 ý = 1,0đ (tối đa 4,00đ)
+    // Phần III (6 câu TLN): 0,5đ/câu (tối đa 3,00đ)
+    // Tổng gốc tối đa = 11,50đ -> quy đổi về thang điểm 10,00
     function calculateScore() {
       rawQuizScore = 0;
       
@@ -1405,7 +1519,7 @@
         stt: quizUserInfo.stt || "",
         diem: finalQuizScore,
         tongDiem: totalScore,
-        tenGame: "BAI 10 - TOA DO VECTO OXY"
+        tenGame: "BAI 11 - TICH VO HUONG VECTO"
       };
 
       const url = "https://script.google.com/macros/s/AKfycbxKGYC7AKG9TBL7EOqO_VB5hXV2-JYvzA2u2VG-g2z7Zg57KodaOMeseM1LS6vh4K08Ng/exec";
@@ -1446,10 +1560,10 @@
       document.getElementById('res-accuracy').innerText = `${accuracy}%`;
 
       let rating = "";
-      if (finalQuizScore >= 9) { rating = "Xuất sắc (Làm chủ Tọa độ Vectơ!)"; } 
+      if (finalQuizScore >= 9) { rating = "Xuất sắc (Làm chủ Tích vô hướng!)"; } 
       else if (finalQuizScore >= 7) { rating = "Khá - Tốt (Làm bài rất ổn)"; } 
       else if (finalQuizScore >= 5) { rating = "Đạt (Cần luyện thêm bài tập)"; } 
-      else { rating = "Cần ôn tập lại công thức tọa độ"; }
+      else { rating = "Cần ôn tập lại công thức tích vô hướng"; }
       document.getElementById('rating').innerText = `Xếp loại: ${rating}`;
 
       const skillsAnalysis = {};
@@ -1484,16 +1598,16 @@
       const tipsContent = document.getElementById('tips-content');
       if (weakSkillsList.length > 0) {
         tipsContent.innerHTML = `
-          <p>Qua thống kê bài luyện tập Bài 10, bạn nên tập trung củng cố thêm các kỹ năng sau:</p>
+          <p>Qua thống kê bài luyện tập Bài 11, bạn nên tập trung củng cố thêm các kỹ năng sau:</p>
           <ul style="margin: 8px 0 12px 20px; font-weight: bold; color: var(--danger-color);">
             ${weakSkillsList.map(s => `<li>- ${s}</li>`).join('')}
           </ul>
-          <p><b>Đề xuất ôn tập:</b> Hãy xem kỹ lời giải sư phạm bên dưới, đặc biệt chú trọng dạng bài về <i>${weakestSkill}</i> để nắm vững kiến thức Chương 4.</p>
+          <p><b>Đề xuất ôn tập:</b> Hãy xem kỹ lời giải sư phạm bên dưới, đặc biệt chú trọng dạng bài về <i>${weakestSkill}</i> để làm chủ toàn bộ Chương 4.</p>
         `;
       } else {
         tipsContent.innerHTML = `
-          <p style="color: var(--success-color); font-weight: bold;">&check; Quá xuất sắc! Bạn đã chinh phục trọn vẹn Bài 10: Vectơ trong mặt phẳng tọa độ.</p>
-          <p style="margin-top: 5px;">Hãy tiếp tục phát huy phong độ này cho các bài học tiếp theo nhé!</p>
+          <p style="color: var(--success-color); font-weight: bold;">&check; Quá xuất sắc! Bạn đã chinh phục trọn vẹn Bài 11: Tích vô hướng của hai véctơ.</p>
+          <p style="margin-top: 5px;">Hãy tiếp tục phát huy phong độ này cho các bài kiểm tra tiếp theo nhé!</p>
         `;
       }
 
